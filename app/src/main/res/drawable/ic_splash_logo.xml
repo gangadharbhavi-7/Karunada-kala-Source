@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Background circle -->
+    <path
+        android:fillColor="#FDD835"
+        android:pathData="M54,54m-46,0a46,46 0,1 1,92 0a46,46 0,1 1,-92 0" />
+
+    <!-- Stylised lamp / diya shape -->
+    <path
+        android:fillColor="#C62828"
+        android:pathData="M54,28 C40,28 30,36 30,46 C30,54 36,60 44,62 L44,70 C44,72 46,74 48,74 L60,74 C62,74 64,72 64,70 L64,62 C72,60 78,54 78,46 C78,36 68,28 54,28Z" />
+
+    <!-- Flame -->
+    <path
+        android:fillColor="#FDD835"
+        android:pathData="M54,32 C54,32 46,42 50,48 C52,51 54,50 54,50 C54,50 56,51 58,48 C62,42 54,32 54,32Z" />
+
+    <!-- Base of lamp -->
+    <path
+        android:fillColor="#1A237E"
+        android:pathData="M44,74 L64,74 L66,82 L42,82 Z" />
+
+    <!-- Decorative dots -->
+    <path
+        android:fillColor="#FDD835"
+        android:pathData="M36,80m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0" />
+    <path
+        android:fillColor="#FDD835"
+        android:pathData="M54,82m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0" />
+    <path
+        android:fillColor="#FDD835"
+        android:pathData="M72,80m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0" />
+</vector>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Background -->
+    <path
+        android:fillColor="#1A237E"
+        android:pathData="M0,0h108v108h-108z" />
+
+    <!-- Yellow circle -->
+    <path
+        android:fillColor="#FDD835"
+        android:pathData="M54,54m-38,0a38,38 0,1 1,76 0a38,38 0,1 1,-76 0" />
+
+    <!-- Diya body -->
+    <path
+        android:fillColor="#C62828"
+        android:pathData="M54,30 C42,30 34,38 34,47 C34,54 39,59 46,61 L46,68 C46,70 48,72 50,72 L58,72 C60,72 62,70 62,68 L62,61 C69,59 74,54 74,47 C74,38 66,30 54,30Z" />
+
+    <!-- Flame -->
+    <path
+        android:fillColor="#FDD835"
+        android:pathData="M54,34 C54,34 47,43 51,48 C52.5,50.5 54,50 54,50 C54,50 55.5,50.5 57,48 C61,43 54,34 54,34Z" />
+
+    <!-- Base -->
+    <path
+        android:fillColor="#1A237E"
+        android:pathData="M46,72 L62,72 L64,79 L44,79 Z" />
+</vector>
